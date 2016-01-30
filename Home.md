@@ -2,4 +2,4 @@
 
 > Expedia Bellcodo aims to provide community for young programmers in and around the Eastside. Everyone will be treated with respect, individualism, and growth. Each member will have opportunities to learn from seasoned programmers and ultimately be seasoned programmers teaching others.
 
-> The journey of the dojo starts here.
+The journey of the dojo starts here. Each session a new git repo will be generated. On the right a growing navigation will keep track of all the repos we've generated in chronological order.
