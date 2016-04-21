@@ -12,3 +12,8 @@
 * Building a webapp! Using heroku and deploy pipeline.
   * [ link ](../../supreme-system)
   * [ wiki ](../../supreme-system/wiki)
+
+### laughing-meme
+* typing picker module using random and urllib2.
+  * link
+  * wiki
