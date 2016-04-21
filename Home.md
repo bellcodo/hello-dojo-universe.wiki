@@ -4,7 +4,8 @@
 
 The journey of the dojo starts here. Each session a new git repo will be generated. On the right a growing navigation will keep track of all the repos in chronological order. Dojo specific content/activities will be documented in repo wikis. The main README.md for the repo will link to the wiki. Or click the 'wiki' tab in github.
 
-* [building-an-activity-planner](https://github.com/bellcodo/potential-octo-chainsaw/wiki#building-an-activity-planner)
+### See the dojo greats!
+* [ Charles Babbage and the Difference Engine ](dojo_greats_01)
 
 
 ### fluffy-octo-guacamole
