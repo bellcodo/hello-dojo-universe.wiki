@@ -15,5 +15,5 @@
 
 ### laughing-meme
 * typing picker module using random and urllib2.
-  * link
-  * wiki
+  * [ link ](../../laughing-meme)
+  * [ wiki ](../../laughing-meme/wiki)
