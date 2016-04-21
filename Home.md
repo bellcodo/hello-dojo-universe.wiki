@@ -12,4 +12,4 @@ The journey of the dojo starts here. Each session a new git repo will be generat
 * [ Debugging with Grace Hopper ](dojo_greats_05)
 
 ### Start the journey!
-* [ Activity Picker ](https://github.com/bellcodo/potential-octo-chainsaw)
+* [ Activity Picker ](../../bellcodo/potential-octo-chainsaw)
