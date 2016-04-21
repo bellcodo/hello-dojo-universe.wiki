@@ -27,3 +27,8 @@
 * typing picker released to profile in webapp
   * [ link ](../../refactored-octo-robot)
   * [ wiki ](../../refactored-octo-robot/wiki)
+
+### ideal-octo-spoon
+* what it means to exist virtually --profile in webapp
+  * [ link ](../../ideal-octo-spoon)
+  * [ wiki ](../../ideal-octo-spoon/wiki)
