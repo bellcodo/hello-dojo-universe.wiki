@@ -5,8 +5,8 @@
 The journey of the dojo starts here. Each session a new git repo will be generated. On the right a growing navigation will keep track of all the repos in chronological order. Dojo specific content/activities will be documented in repo wikis. The main README.md for the repo will link to the wiki. Or click the 'wiki' tab in github.
 
 ### See the dojo greats!
-* [ Charles Babbage and the Difference Engine ](dojo_greats_01)
-* [ Ada Lovelace with the Difference Engine ](dojo_greats_02)
+* [ Charles Babbage conceives the machine ](dojo_greats_01)
+* [ Ada Lovelace solves the first puzzle ](dojo_greats_02)
 * [ Our ABC's with John Vincent Atanasoff ](dojo_greats_03)
 * [ Alan Turing the Enigma ](dojo_greats_04)
 * [ Debugging with Grace Hopper ](dojo_greats_05)
