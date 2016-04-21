@@ -10,3 +10,6 @@ The journey of the dojo starts here. Each session a new git repo will be generat
 * [ Our ABC's with John Vincent Atanasoff ](dojo_greats_03)
 * [ Alan Turing the Enigma ](dojo_greats_04)
 * [ Debugging with Grace Hopper ](dojo_greats_05)
+
+### Start the journey!
+* [ Activity Picker ]()
