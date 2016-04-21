@@ -29,8 +29,6 @@ The journey of the dojo starts here. Each session a new git repo will be generat
   * [ wiki ](../../../laughing-meme/wiki)
 
 
-# Charles Babbage and the Difference Engine
-* ![Image of Charles Babbage on banner](https://raw.githubusercontent.com/bellcodo/fluffy-octo-guacamole/master/resources/images/15547212342_8b3b64336b_b.jpg)
 
 # Ada Lovelace by Difference Engine
 * ![Image of Ada Lovelace by Difference Engine](https://raw.githubusercontent.com/bellcodo/fluffy-octo-guacamole/master/resources/images/software-ada-lovelace-and-a-trial-model-of-a-part-of-charles-babbages-analytical-engine.jpg)
