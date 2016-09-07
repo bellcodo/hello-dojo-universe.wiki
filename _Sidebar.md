@@ -3,10 +3,10 @@
   * [ link ](../../fluffy-octo-guacamole)
   * [ wiki ](../../fluffy-octo-guacamole/wiki)
 
-### potential-octo-chainsaw
+### activity-picker
 * `activity_picker` module using random and urllib2.
-  * [ link ](../../potential-octo-chainsaw)
-  * [ wiki ](../../potential-octo-chainsaw/wiki)
+  * [ link ](../../activity-picker)
+  * [ wiki ](../../activity-picker/wiki)
 
 ### supreme-system
 * django tutorial webapp
@@ -18,10 +18,10 @@
   * [ link ](../../laughing-meme)
   * [ wiki ](../../laughing-meme/wiki)
 
-### solid-octo-computing-machine
+### building-a-webapp
 * Building a webapp! Using heroku and deploy pipeline.
-  * [ link ](../../solid-octo-computing-machine)
-  * [ wiki ](../../solid-octo-computing-machine/wiki)
+  * [ link ](../../building-a-webapp)
+  * [ wiki ](../../building-a-webapp/wiki)
 
 ### refactored-octo-robot
 * typing picker released to profile in webapp
