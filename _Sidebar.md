@@ -1,12 +1,17 @@
-### fluffy-octo-guacamole
+### hello-dojo-universe
 * First repo for the dojo!
-  * [ link ](../../fluffy-octo-guacamole)
-  * [ wiki ](../../fluffy-octo-guacamole/wiki)
+  * [ link ](../../hello-dojo-universe)
+  * [ wiki ](../../hello-dojo-universe/wiki)
 
 ### activity-picker
 * `activity_picker` module using random and urllib2.
   * [ link ](../../activity-picker)
   * [ wiki ](../../activity-picker/wiki)
+
+### building-a-webapp
+* Building a webapp! Using heroku and deploy pipeline.
+  * [ link ](../../building-a-webapp)
+  * [ wiki ](../../building-a-webapp/wiki)
 
 ### supreme-system
 * django tutorial webapp
@@ -17,11 +22,6 @@
 * typing picker module using random and urllib2.
   * [ link ](../../laughing-meme)
   * [ wiki ](../../laughing-meme/wiki)
-
-### building-a-webapp
-* Building a webapp! Using heroku and deploy pipeline.
-  * [ link ](../../building-a-webapp)
-  * [ wiki ](../../building-a-webapp/wiki)
 
 ### refactored-octo-robot
 * typing picker released to profile in webapp
