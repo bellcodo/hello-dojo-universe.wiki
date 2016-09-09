@@ -32,3 +32,8 @@
 * what it means to exist virtually --profile in webapp
   * [ link ](../../ideal-octo-spoon)
   * [ wiki ](../../ideal-octo-spoon/wiki)
+
+### dragon-realm-game
+* a text based dungeon game
+  * [ link ](../../dragon-realm-game)
+  * [ wiki ](../../dragon-realm-game/wiki)
