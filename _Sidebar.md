@@ -37,3 +37,8 @@
 * a text based dungeon game
   * [ link ](../../dragon-realm-game)
   * [ wiki ](../../dragon-realm-game/wiki)
+
+### creating-cliq
+* sprite development
+  * [ link ](../../creating-cliq)
+  * [ wiki ](../../creating-cliq/wiki)
