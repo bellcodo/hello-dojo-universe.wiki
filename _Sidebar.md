@@ -42,3 +42,8 @@
 * sprite development
   * [ link ](../../creating-cliq)
   * [ wiki ](../../creating-cliq/wiki)
+
+### guess-the-number
+* sprite development
+  * [ link ](../../guess-the-number)
+  * [ wiki ](../../guess-the-number/wiki)
